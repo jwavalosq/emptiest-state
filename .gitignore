@@ -4,3 +4,4 @@ __pycache__/
 .ipynb_checkpoints/
 publish_emptiest.py
 publish_emptiest.log
+data/raw/geo/

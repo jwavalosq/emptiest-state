@@ -6,6 +6,10 @@ Then I found the trap. Empty can mean four different things, and the winner chan
 
 **Story site:** https://jwavalosq.github.io/emptiest-state/
 
+![Where America actually lives, every county by density](charts/13_map_county_density_national.png)
+
+*Every county equivalent by people per square mile, log scale. Pale is empty, navy is packed. Alaska and Hawaii are insets, Alaska scaled down. More maps below and on the story site.*
+
 ## The verdict in 30 seconds
 
 - **Round 1, raw density:** Alaska wins. 1.30 people per square mile of land. Wyoming is second at 6.05.
@@ -16,6 +20,20 @@ Then I found the trap. Empty can mean four different things, and the winner chan
 If I must hand one state the trophy, I hand it to Alaska. It wins two of four rounds. But the emptiest daily life is Wyoming, and the emptiest map with a big city attached is Nevada. The question was never really which state is emptiest. The question was what empty means.
 
 For scale, the other extreme is New Jersey at about 1,292 people per square mile, roughly 997 times denser than Alaska. The District of Columbia, about 11,489 per square mile, appears only as a labeled contrast. It is not a state, so it is never ranked.
+
+## The contest on maps
+
+One map per round, all 50 states, winner labeled. Density maps use a log scale, stated on each legend, because Alaska at 1.30 and New Jersey at about 1,292 cannot share a plain scale honestly. Alaska and Hawaii are insets on national maps, Alaska scaled down, and each map says so.
+
+![Round 1 map, raw density](charts/09_map_round1_raw_density.png)
+
+![Round 2 map, lived density](charts/10_map_round2_lived_density.png)
+
+![Round 3 map, concentration](charts/11_map_round3_concentration.png)
+
+![Round 4 map, empty land share](charts/12_map_round4_empty_land.png)
+
+Close-ups tell the drama: [Alaska counties](charts/14_map_alaska_counties.png) with Yukon-Koyukuk outlined, [Nevada counties](charts/15_map_nevada_counties.png) with the three teal counties holding 90.7 percent of its people, [Wyoming counties](charts/16_map_wyoming_counties.png) with no big city spike, and the [three winners map](charts/17_map_three_winners.png).
 
 ## How each round works
 
@@ -33,14 +51,14 @@ For scale, the other extreme is New Jersey at about 1,292 people per square mile
 
 ## What is in this repo
 
-- `notebooks/` five notebooks, one chapter each, executed end to end with zero errors.
-- `scripts/build_project.py` rebuilds processed data, results tables, and all 8 charts from the raw files.
+- `notebooks/` six notebooks, one chapter each including the maps chapter, executed end to end with zero errors.
+- `scripts/build_project.py` rebuilds processed data, results tables, and all 8 charts from the raw files. `scripts/build_maps.py` rebuilds the 9 maps and 7 candidate silhouettes, downloading the Census boundary files into `data/raw/geo/` on first run.
 - `scripts/verify_headlines.py` checks every headline number against the processed data.
 - `scripts/run_all.sh` runs the full rebuild and verification.
 - `data/raw/` the three Census source files, exactly as downloaded.
 - `data/processed/` county table and state metrics table.
 - `results/` one ranking table per round, the candidate scoreboard, and county tables for Alaska, Nevada, and Wyoming.
-- `charts/` and `docs/charts/` the 8 charts. `docs/index.html` is the story site.
+- `charts/` and `docs/charts/` the 8 charts and 9 maps. `docs/maps/` holds the candidate silhouettes. `docs/index.html` is the story site.
 - `script-es.md` and `script-en.md` narration scripts for a video version, Spanish and English, using only the verified numbers from this build. `thumbnail-concept.md` describes the thumbnail idea.
 
 ## Run it yourself
@@ -56,3 +74,4 @@ bash scripts/run_all.sh
 - Round 3 adds whole counties, so the winning share can hold slightly more than 90 percent of people. Nevada holds 90.7 percent. The method is stated so anyone can redo it.
 - Population figures are July 1, 2024 estimates from Vintage 2024. A newer vintage will shift small numbers. The round winners have wide margins, except that Alaska and Nevada are close in Round 3 land share, 20.8 percent against 13.1 percent, which is still a clear gap.
 - Land area excludes water. Including water would flatter states with big lakes and coastlines, so I did not.
+- Maps: Alaska is scaled down in national insets, density colors are log scale, and boundaries are generalized Census cartographic files made for display. Each map states its scale and source on the image.

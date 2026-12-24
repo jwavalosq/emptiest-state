@@ -16,8 +16,9 @@ A four-round data contest answering one question: which is the emptiest state in
 
 ## Deliverables
 
-- 5 notebooks in `notebooks/`, executed end to end, 0 errors.
-- 8 charts in `charts/`, duplicated in `docs/charts/` for the story site.
+- 6 notebooks in `notebooks/`, executed end to end, 0 errors. Chapter 6 is the maps.
+- 8 charts and 9 maps in `charts/`, duplicated in `docs/charts/` for the story site, plus 7 candidate state silhouettes in `docs/maps/`.
+- Maps added December 23, 2026 at Jesus's request: one choropleth per round for all 50 states (09 to 12), national county density map with all 3,144 county equivalents (13), Alaska, Nevada, and Wyoming county close-ups (14 to 16), and a three winners map (17). Same verified numbers, no finding changed. National maps use Albers equal area with Alaska and Hawaii insets, Alaska scaled down and labeled. Density maps use log scale, stated on each legend. Round 4 uses teal intensity for empty land share with gray for the 38 states at zero.
 - Story site `docs/index.html`, contest rounds, candidate cards, ranking tables, final verdict.
 - Processed tables: `data/processed/counties_2024.csv` with 3,144 county equivalents, `data/processed/state_metrics_2024.csv` with 50 ranked states plus the District of Columbia contrast row.
 - 10 results tables in `results/`.

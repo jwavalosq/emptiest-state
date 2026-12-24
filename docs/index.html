@@ -20,6 +20,8 @@ tr:nth-child(even) td{background:var(--bg)}
 .card b{color:var(--navy);font-size:1.05rem} .card span{display:block;font-size:1.5rem;color:var(--navy);font-weight:bold}
 .verdict{background:var(--navy);color:#fff;border-radius:14px;padding:26px 28px;margin-top:36px}
 .verdict h2{color:#fff;margin-top:0} .verdict b{color:var(--sand)}
+figure{margin:18px 0} figcaption{font-family:Arial,sans-serif;font-size:.92rem;color:#40586B;margin-top:-6px}
+.card img{width:auto;height:74px;border:none;margin:6px 0 2px;display:block}
 footer{text-align:center;color:#6C757D;font-family:Arial,sans-serif;font-size:.9rem;padding:26px}
 a{color:#0077A8}
 </style></head><body>
@@ -30,21 +32,23 @@ a{color:#0077A8}
 <h2>First, the opposite extreme</h2>
 <p>Before the emptiest, meet the fullest. New Jersey packs about <b>1,292 people into every square mile</b> of land. Alaska averages about <b>1.3</b>. New Jersey is roughly 997 times denser. The District of Columbia, at about 11,489 people per square mile, is denser still, but it is a city district, not a state, so it stays out of the contest as a labeled contrast only.</p>
 <img src="charts/08_densest_vs_emptiest.png" alt="Bar chart comparing the densest and emptiest states by people per square mile">
+<figure><img src="charts/13_map_county_density_national.png" alt="Map of all 3,144 county equivalents colored by people per square mile, pale in the West and Alaska, navy in city counties"><figcaption>Where America actually lives. Every county equivalent by density, log scale. The pale West and almost white Alaska are the contest. The navy dots are the cities hiding inside empty looking states. Alaska and Hawaii are insets, Alaska scaled down.</figcaption></figure>
 <h2>Meet the candidates</h2>
 <p>Seven states earned a place. Six by low raw density. Plus Nevada, the famous case of a desert state where almost everyone lives in Las Vegas or Reno.</p>
 <div class="cards">
-<div class="card"><b>Alaska</b><span>740,133</span>people on 571,242 sq mi of land</div>
-<div class="card"><b>Wyoming</b><span>587,618</span>people, the smallest state population</div>
-<div class="card"><b>Montana</b><span>1,137,233</span>people on 145,550 sq mi</div>
-<div class="card"><b>North Dakota</b><span>796,568</span>people, Cass County leads</div>
-<div class="card"><b>South Dakota</b><span>924,669</span>people, Sioux Falls leads</div>
-<div class="card"><b>New Mexico</b><span>2,130,256</span>people, Albuquerque leads</div>
-<div class="card"><b>Nevada</b><span>3,267,467</span>people, 73.4% in Clark County</div>
+<div class="card"><b>Alaska</b><img src="maps/candidate_AK.png" alt="Map silhouette of Alaska"><span>740,133</span>people on 571,242 sq mi of land</div>
+<div class="card"><b>Wyoming</b><img src="maps/candidate_WY.png" alt="Map silhouette of Wyoming"><span>587,618</span>people, the smallest state population</div>
+<div class="card"><b>Montana</b><img src="maps/candidate_MT.png" alt="Map silhouette of Montana"><span>1,137,233</span>people on 145,550 sq mi</div>
+<div class="card"><b>North Dakota</b><img src="maps/candidate_ND.png" alt="Map silhouette of North Dakota"><span>796,568</span>people, Cass County leads</div>
+<div class="card"><b>South Dakota</b><img src="maps/candidate_SD.png" alt="Map silhouette of South Dakota"><span>924,669</span>people, Sioux Falls leads</div>
+<div class="card"><b>New Mexico</b><img src="maps/candidate_NM.png" alt="Map silhouette of New Mexico"><span>2,130,256</span>people, Albuquerque leads</div>
+<div class="card"><b>Nevada</b><img src="maps/candidate_NV.png" alt="Map silhouette of Nevada"><span>3,267,467</span>people, 73.4% in Clark County</div>
 </div>
 
 <h2>Round 1: empty on paper</h2>
 <p>The simplest definition. Spread every person evenly over every square mile of land. Who gets the most room? Population divided by land area, water excluded.</p>
 <table><thead><tr><th>#</th><th>State</th><th>People</th><th>Land, sq mi</th><th>People per sq mi</th></tr></thead><tbody><tr><td>1</td><td>Alaska</td><td>740,133</td><td>571,242</td><td>1.30</td></tr><tr><td>2</td><td>Wyoming</td><td>587,618</td><td>97,089</td><td>6.05</td></tr><tr><td>3</td><td>Montana</td><td>1,137,233</td><td>145,550</td><td>7.81</td></tr><tr><td>4</td><td>North Dakota</td><td>796,568</td><td>68,994</td><td>11.55</td></tr><tr><td>5</td><td>South Dakota</td><td>924,669</td><td>75,808</td><td>12.20</td></tr><tr><td>6</td><td>New Mexico</td><td>2,130,256</td><td>121,313</td><td>17.56</td></tr><tr><td>7</td><td>Idaho</td><td>2,001,619</td><td>82,645</td><td>24.22</td></tr></tbody></table>
+<figure><img src="charts/09_map_round1_raw_density.png" alt="Choropleth map of raw density for all 50 states, Alaska palest and labeled winner at 1.30 people per square mile"><figcaption>Round 1 on a map. Pale means empty. The whole northern Rockies and Great Plains are pale, the East is navy, and Alaska, in the inset, is palest of all. Log scale, Alaska scaled down in the inset.</figcaption></figure>
 <img src="charts/01_round1_raw_density.png" alt="Round 1 raw density ranking">
 <div class="winner"><b>Round 1 winner: Alaska, 1.30 people per square mile.</b> It is not close. Wyoming is second at 6.05, almost five times denser. Alaska alone has more land than Texas, California, and Montana combined.</div>
 <p>But nobody lives spread evenly. That is the trap, and Round 2 springs it.</p>
@@ -52,25 +56,31 @@ a{color:#0077A8}
 <h2>Round 2: empty where people actually live</h2>
 <p>Pick a random resident. How dense is their county? Average that across every resident. Statisticians call it population-weighted density. I call it lived density.</p>
 <table><thead><tr><th>#</th><th>State</th><th>Raw density</th><th>Lived density</th></tr></thead><tbody><tr><td>1</td><td>Wyoming</td><td>6.05</td><td>12.9</td></tr><tr><td>2</td><td>Montana</td><td>7.81</td><td>30.7</td></tr><tr><td>3</td><td>North Dakota</td><td>11.55</td><td>49.3</td></tr><tr><td>4</td><td>Alaska</td><td>1.30</td><td>69.8</td></tr><tr><td>5</td><td>South Dakota</td><td>12.20</td><td>85.8</td></tr><tr><td>6</td><td>Vermont</td><td>70.36</td><td>129.1</td></tr><tr><td>7</td><td>Mississippi</td><td>62.72</td><td>144.8</td></tr></tbody></table>
+<figure><img src="charts/10_map_round2_lived_density.png" alt="Choropleth map of lived density for all 50 states, Wyoming palest and labeled winner at 12.9"><figcaption>Round 2 on a map. Watch Alaska darken: its people live in Anchorage, so daily life there is not the emptiest. Wyoming stays palest. Log scale, Alaska scaled down in the inset.</figcaption></figure>
 <img src="charts/02_round2_lived_density.png" alt="Round 2 lived density ranking">
 <div class="winner"><b>Round 2 winner: Wyoming, lived density 12.9.</b> Montana is second at 30.7. Alaska falls to fourth at 69.8, because 39.1 percent of Alaskans live in Anchorage Municipality. Nevada drops to 244.7. Las Vegas is not empty at all.</div>
 <img src="charts/06_raw_vs_lived_scatter.png" alt="Scatter plot of raw density versus lived density for all 50 states">
 
+<figure><img src="charts/16_map_wyoming_counties.png" alt="Map of Wyoming counties by density with Laramie County and Natrona County labeled"><figcaption>Wyoming up close. No county is navy, no city dominates. Laramie County, home of Cheyenne, is the largest and still holds only 17.3 percent of the state. That even spread is the Round 2 win.</figcaption></figure>
 <h2>Round 3: how little land holds almost everyone</h2>
 <p>Sort each state's counties from densest to emptiest. Add counties until they hold 90 percent of the people. How much land did you need? The smaller the share, the more of the state is left over for almost nobody. Counties are added whole, and I state the method plainly so anyone can redo it.</p>
 <table><thead><tr><th>#</th><th>State</th><th>Land holding 90% of people</th><th>Counties needed</th></tr></thead><tbody><tr><td>1</td><td>Nevada</td><td>13.1%</td><td>3</td></tr><tr><td>2</td><td>Utah</td><td>19.2%</td><td>11</td></tr><tr><td>3</td><td>Alaska</td><td>20.8%</td><td>18</td></tr><tr><td>4</td><td>Texas</td><td>21.4%</td><td>64</td></tr><tr><td>5</td><td>Colorado</td><td>24.2%</td><td>18</td></tr><tr><td>6</td><td>Oregon</td><td>30.8%</td><td>19</td></tr><tr><td>7</td><td>Nebraska</td><td>30.9%</td><td>39</td></tr></tbody></table>
+<figure><img src="charts/11_map_round3_concentration.png" alt="Choropleth map of land share holding 90 percent of people, Nevada palest and labeled winner at 13.1 percent"><figcaption>Round 3 on a map. Pale means concentrated: almost everyone fits on a small share of land. Nevada is palest, Utah and Alaska follow. The dark Midwest and New England spread their people everywhere.</figcaption></figure>
 <img src="charts/03_round3_concentration.png" alt="Round 3 concentration ranking">
 <div class="winner"><b>Round 3 winner: Nevada. Just 13.1 percent of its land holds 90.7 percent of its people</b>, in only 3 counties: Carson City, Clark County, and Washoe County. Utah is second at 19.2 percent, Alaska third at 20.8 percent.</div>
 <p>And Wyoming, the Round 2 champion? It collapses. Wyoming needs 72.4 percent of its land to hold 90 percent of its people, rank 46 of 50. Wyoming is not concentrated. Its people are spread thin everywhere, which is exactly why daily life there feels so empty.</p>
 
+<figure><img src="charts/15_map_nevada_counties.png" alt="Map of Nevada with Carson City, Clark County, and Washoe County in teal and the rest pale"><figcaption>Nevada up close. Three teal counties, Carson City, Clark, and Washoe, hold 90.7 percent of the people. Everything pale is the empty part, and it is most of the state.</figcaption></figure>
 <h2>Round 4: truly empty land</h2>
 <p>Last definition. What share of a state's land sits in counties with under 1 person per square mile? More than a full square mile per person, on average. That is my stated line for truly empty.</p>
 <table><thead><tr><th>#</th><th>State</th><th>Land under 1 person per sq mi</th><th>Empty land, sq mi</th></tr></thead><tbody><tr><td>1</td><td>Alaska</td><td>85.9%</td><td>490,869</td></tr><tr><td>2</td><td>Nevada</td><td>24.8%</td><td>27,278</td></tr><tr><td>3</td><td>Montana</td><td>18.6%</td><td>27,034</td></tr><tr><td>4</td><td>Nebraska</td><td>17.3%</td><td>13,268</td></tr><tr><td>5</td><td>Oregon</td><td>12.3%</td><td>11,850</td></tr><tr><td>6</td><td>Texas</td><td>9.5%</td><td>24,832</td></tr><tr><td>7</td><td>New Mexico</td><td>9.4%</td><td>11,373</td></tr></tbody></table>
+<figure><img src="charts/12_map_round4_empty_land.png" alt="Choropleth map of empty land share, Alaska deep teal and labeled winner at 85.9 percent, 38 states gray with none"><figcaption>Round 4 on a map. Teal means land under 1 person per square mile. Only 12 states have any. Alaska is deep teal at 85.9 percent. Gray states have none at all. Alaska scaled down in the inset.</figcaption></figure>
 <img src="charts/04_round4_empty_land.png" alt="Round 4 empty land share ranking">
 <div class="winner"><b>Round 4 winner: Alaska, in a landslide. 85.9 percent of its land</b>, about 490,869 square miles, sits in county equivalents under 1 person per square mile. Nevada is second at 24.8 percent. Montana third at 18.6 percent.</div>
 <p>Only 12 states have any land under that line at all. In the other 38, every single county averages at least 1 person per square mile. The emptiest county equivalent in America is Yukon-Koyukuk Census Area, Alaska: 5,099 people on 145,769 square miles, about 0.035 people per square mile. One person for every 29 square miles.</p>
 <img src="charts/07_county_density_strip.png" alt="One dot per county showing county density in Wyoming, Nevada, and Alaska">
 
+<figure><img src="charts/14_map_alaska_counties.png" alt="Map of Alaska county equivalents by density, Yukon-Koyukuk outlined in gold and Anchorage labeled"><figcaption>Alaska up close, at true relative scale. Yukon-Koyukuk, outlined in gold, is the emptiest county in America: 5,099 people on 145,769 square miles. The one dark corner is Anchorage, where 39.1 percent of Alaskans live.</figcaption></figure>
 <h2>The final scoreboard</h2>
 <table><thead><tr><th>#</th><th>State</th><th>Round 1 rank</th><th>Round 2 rank</th><th>Round 3 rank</th><th>Round 4 rank</th></tr></thead><tbody><tr><td>1</td><td>Alaska</td><td>1</td><td>4</td><td>3</td><td>1</td></tr><tr><td>2</td><td>Wyoming</td><td>2</td><td>1</td><td>46</td><td>12</td></tr><tr><td>3</td><td>Montana</td><td>3</td><td>2</td><td>21</td><td>3</td></tr><tr><td>4</td><td>North Dakota</td><td>4</td><td>3</td><td>25</td><td>11</td></tr><tr><td>5</td><td>South Dakota</td><td>5</td><td>5</td><td>18</td><td>8</td></tr><tr><td>6</td><td>New Mexico</td><td>6</td><td>11</td><td>19</td><td>7</td></tr><tr><td>7</td><td>Nevada</td><td>9</td><td>13</td><td>1</td><td>2</td></tr></tbody></table>
 <img src="charts/05_candidate_rank_bump.png" alt="Candidate ranks across the four rounds">
@@ -81,6 +91,7 @@ a{color:#0077A8}
 <p><b>Wyoming</b> is emptiest where people actually live: lived density of 12.9, the lowest in America.</p>
 <p><b>Nevada</b> is emptiest by concentration: 90 percent of its people fit on 13.1 percent of its land.</p>
 <p>If you force me to hand one state the trophy, I hand it to Alaska. It wins two of four rounds, and its Round 4 margin is the biggest of the contest. But move there expecting the emptiest daily life and Anchorage will surprise you. For that, Wyoming is the honest answer. And Nevada is mostly empty land with a big city attached.</p>
+<figure><img src="charts/17_map_three_winners.png" alt="Map highlighting Alaska, Wyoming, and Nevada as the three round winners"><figcaption>Three winners, one question. Alaska took Rounds 1 and 4, Wyoming Round 2, Nevada Round 3.</figcaption></figure>
 <p>The question was never really which state is emptiest. The question was what empty means.</p></div>
 
 <h2>How I did it, in plain words</h2>

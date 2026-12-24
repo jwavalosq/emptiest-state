@@ -1,6 +1,6 @@
 # Provenance
 
-Every number in this project comes from the three public Census files below. Nothing was invented, estimated by me, or copied from a secondary ranking.
+Every number in this project comes from the three public Census files below. Map shapes come from the two Census boundary files in item 4. Shapes carry no numbers, they only draw the borders. Nothing was invented, estimated by me, or copied from a secondary ranking.
 
 ## Sources
 
@@ -23,9 +23,16 @@ Every number in this project comes from the three public Census files below. Not
    - URL: https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_state_national.zip
    - Local copy: `data/raw/2024_Gaz_state_national.zip`. State land in the metrics table is the sum of county land, and it matches this state file.
 
+4. **Map geometry, state and county boundaries**
+   - U.S. Census Bureau, 2024 cartographic boundary files, 1:20,000,000 generalized resolution, made for display maps.
+   - Files: `cb_2024_us_state_20m.zip` and `cb_2024_us_county_20m.zip`.
+   - URLs: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_20m.zip and https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_20m.zip
+   - Local copies live in `data/raw/geo/`, kept out of git. `scripts/build_maps.py` downloads them again on a fresh clone.
+   - Joins: states by postal abbreviation, counties by 5-digit GEOID against the processed county table. District of Columbia and Puerto Rico shapes are not drawn, the contest is the 50 states.
+
 ## Access date
 
-Downloaded December 23, 2026, America/New_York.
+Population and land files downloaded December 23, 2026, America/New_York. Boundary files downloaded December 23, 2026, America/New_York, for the maps update the same night.
 
 ## Scope decisions
 
