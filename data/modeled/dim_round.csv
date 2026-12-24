@@ -1,0 +1,5 @@
+round_number,round_name,metric_name,metric_unit,winner_rule,definition
+1,Raw density,raw_density_per_sq_mi,people per sq mi,lowest wins,"State population divided by state land area, water excluded."
+2,Lived density,lived_density_per_sq_mi,people per sq mi,lowest wins,Population-weighted county density. Average county density experienced by a resident.
+3,Concentration,land_share_for_90pct_pct,percent of state land,lowest wins,Land share of densest whole counties holding at least 90 percent of state population.
+4,Empty land,empty_land_share_pct,percent of state land,highest wins,Share of state land in counties under 1 person per sq mi.

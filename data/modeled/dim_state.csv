@@ -1,0 +1,52 @@
+state_geoid,state_name,state_abbr,in_contest_50_states,is_candidate,county_equivalents,population_2024,land_sq_mi,largest_county_name,largest_county_pop_share_pct
+01,Alabama,AL,True,False,67,5157699,50651.03,Jefferson County,12.888382978533643
+02,Alaska,AK,True,True,30,740133,571241.633,Anchorage Municipality,39.12810265182068
+04,Arizona,AZ,True,False,15,7582384,113655.398,Maricopa County,61.63095933943731
+05,Arkansas,AR,True,False,75,3088354,51991.95,Pulaski County,12.991030173354478
+06,California,CA,True,False,58,39431263,155859.19,Los Angeles County,24.744779288454446
+08,Colorado,CO,True,False,64,5957493,103637.148,El Paso County,12.635717742345648
+09,Connecticut,CT,True,False,9,3675069,4842.493,Capitol Planning Region,26.979302973631242
+10,Delaware,DE,True,False,3,1051917,1948.539,New Castle County,55.906787322573926
+11,District of Columbia,DC,False,False,1,702250,61.126,District of Columbia,100.0
+12,Florida,FL,True,False,67,23372215,53654.836,Miami-Dade County,12.144595623478562
+13,Georgia,GA,True,False,159,11180878,57716.776,Fulton County,9.751953290251446
+15,Hawaii,HI,True,False,5,1446146,6422.588,Honolulu County,69.06266725489681
+16,Idaho,ID,True,False,44,2001619,82645.368,Ada County,26.768281076468597
+17,Illinois,IL,True,False,102,12710158,55513.081,Cook County,40.77539398015351
+18,Indiana,IN,True,False,92,6924275,35825.146,Marion County,14.17661776864726
+19,Iowa,IA,True,False,99,3241488,55853.671,Polk County,15.924322409954932
+20,Kansas,KS,True,False,105,2970606,81758.609,Johnson County,21.284411328866902
+21,Kentucky,KY,True,False,120,4588372,39485.417,Jefferson County,17.30201910394362
+22,Louisiana,LA,True,False,64,4597740,43212.893,East Baton Rouge Parish,9.853145240922714
+23,Maine,ME,True,False,16,1405012,30845.085,Cumberland County,22.33496938104443
+24,Maryland,MD,True,False,24,6263220,9710.943,Montgomery County,17.27981772953848
+25,Massachusetts,MA,True,False,14,7136171,7800.963,Middlesex County,23.387275893472843
+26,Michigan,MI,True,False,83,10140459,56610.96,Wayne County,17.46531394683416
+27,Minnesota,MN,True,False,87,5793151,79631.562,Hennepin County,21.97998981901214
+28,Mississippi,MS,True,False,82,2943045,46924.582,Harrison County,7.262206320324697
+29,Missouri,MO,True,False,115,6245466,68746.418,St. Louis County,15.898397333361514
+30,Montana,MT,True,True,56,1137233,145550.253,Yellowstone County,15.087761259126317
+31,Nebraska,NE,True,False,93,2005465,76815.008,Douglas County,29.975990605670006
+32,Nevada,NV,True,True,17,3267467,109860.371,Clark County,73.41683940495804
+33,New Hampshire,NH,True,False,10,1409032,8953.792,Hillsborough County,30.550193324211232
+34,New Jersey,NJ,True,False,21,9500851,7354.953,Bergen County,10.300561497070104
+35,New Mexico,NM,True,True,33,2130256,121312.733,Bernalillo County,31.53362788322155
+36,New York,NY,True,False,62,19867248,47123.444,Kings County,13.175609425120177
+37,North Carolina,NC,True,False,100,11046024,48624.152,Wake County,11.157353994523278
+38,North Dakota,ND,True,True,53,796568,68994.266,Cass County,25.22634602444487
+39,Ohio,OH,True,False,88,11883304,40858.923,Franklin County,11.413517654685936
+40,Oklahoma,OK,True,False,77,4095393,68596.696,Oklahoma County,19.936792390864564
+41,Oregon,OR,True,False,36,4272371,95996.748,Multnomah County,18.62892993141279
+42,Pennsylvania,PA,True,False,67,13078751,44742.086,Philadelphia County,12.03414607404025
+44,Rhode Island,RI,True,False,5,1112308,1033.894,Providence County,60.76662219457201
+45,South Carolina,SC,True,False,46,5478831,30064.104,Greenville County,10.417276970214996
+46,South Dakota,SD,True,True,66,924669,75807.943,Minnehaha County,22.563641692324495
+47,Tennessee,TN,True,False,95,7227750,41224.341,Shelby County,12.59769637854104
+48,Texas,TX,True,False,254,31290831,261258.624,Harris County,16.008849365489848
+49,Utah,UT,True,False,29,3503613,82595.705,Salt Lake County,34.71485007048438
+50,Vermont,VT,True,False,14,648493,9217.261,Chittenden County,26.345851073180437
+51,Virginia,VA,True,False,133,8811195,39481.388,Fairfax County,13.175568126684292
+53,Washington,WA,True,False,39,7958180,66455.441,King County,29.406359242942482
+54,West Virginia,WV,True,False,55,1769979,24041.242,Kanawha County,9.825314311638726
+55,Wisconsin,WI,True,False,72,5960975,54168.033,Milwaukee County,15.513233992761252
+56,Wyoming,WY,True,True,23,587618,97088.554,Laramie County,17.321286958534284

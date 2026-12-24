@@ -61,6 +61,20 @@ Close-ups tell the drama: [Alaska counties](charts/14_map_alaska_counties.png) w
 - `charts/` and `docs/charts/` the 8 charts and 9 maps. `docs/maps/` holds the candidate silhouettes. `docs/index.html` is the story site.
 - `script-es.md` and `script-en.md` narration scripts for a video version, Spanish and English, using only the verified numbers from this build. `thumbnail-concept.md` describes the thumbnail idea.
 
+## Dataset package for Power BI and R
+
+This project is the pilot for replicating my portfolio in Power BI and R.
+One clean dataset, built with a real pipeline, then two faces on top.
+Same numbers everywhere, checked against [checks.md](checks.md).
+
+- `data/raw/` untouched Census downloads. The pipeline re-downloads a missing file from Census. Boundary shapefiles stay gitignored in `data/raw/geo/`.
+- `data/staging/` cleaned, typed tables: county population (3,144 rows), county land (3,222 rows including Puerto Rico municipios that drop at the join, stated openly), state land cross-check.
+- `data/modeled/` star schema CSVs ready for Power BI and R: `dim_state` (51 rows, DC flagged as contrast, never ranked), `dim_county` (3,144), `dim_round` (4), `fact_county_population` (3,144), `fact_state_rounds` (200, one row per state per round, winner flagged).
+- `pipeline/build_dataset.py` one command rebuilds staging and modeled from raw and runs 17 data quality checks. It fails loudly if a headline breaks: `python3 pipeline/build_dataset.py`.
+- [data-dictionary.md](data-dictionary.md) every table and column in plain words, with relationships and caveats.
+- `powerbi/` Claude harness ready for the work computer build: instructions, five-page design brief, exact prompts. The .pbip dashboard is not built yet. It happens after Step 0 checks (Claude Code tab, Git, PBIP preview switch). Phase 1 maps are the prebuilt map images. Deneb or Shape Map is Phase 2.
+- `r/README-r.md` the R Markdown contract: read only modeled CSVs, reproduce checks.md, knit to HTML. Report comes after Power BI.
+
 ## Run it yourself
 
 ```bash

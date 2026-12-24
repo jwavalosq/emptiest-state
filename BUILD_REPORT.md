@@ -36,3 +36,29 @@ A four-round data contest answering one question: which is the emptiest state in
 - County geography is coarse, above all in Alaska. A tract-level lived density would differ.
 - Round 3 uses whole counties. A fractional-county version was tested during exploration and did not change any round winner.
 - Vintage 2024 estimates will be superseded. Margins are wide enough that the story should survive a vintage update, but the exact decimals will move.
+
+## Dataset package added December 24, 2026
+
+Pilot for the Power BI and R replication plan. Same verified Census
+numbers, no finding or winner changed.
+
+- Pipeline: `pipeline/build_dataset.py`, one command, raw to staging to
+  modeled, re-downloads missing raw Census files, 17 data quality checks
+  pass, fails loudly on any break. Added to `scripts/run_all.sh`.
+- Staging: stg_county_population 3,144 rows, stg_county_land 3,222 rows
+  (78 Puerto Rico municipios drop at the modeled join, stated in the
+  dictionary), stg_state_land 52 rows cross-check.
+- Modeled star schema CSVs: dim_state 51 rows (DC flagged contrast),
+  dim_county 3,144, dim_round 4, fact_county_population 3,144,
+  fact_state_rounds 200 with rank and winner flag. CSV only, no Parquet:
+  no Parquet library in the build environment and the largest table is
+  about 225 KB.
+- `checks.md` true numbers for Python, Power BI, and R.
+  `data-dictionary.md` tables, columns, relationships, caveats.
+- `powerbi/` Claude harness: instructions, five-page design brief with
+  exact KPI values, ordered prompts with Step 0 checks. Dashboard .pbip
+  not built yet, it happens on the work computer. Phase 1 maps are
+  prebuilt images, Deneb or Shape Map is Phase 2.
+- `r/README-r.md` R Markdown contract, report after Power BI.
+- Headline verification still 24 of 24. Em-dash count zero in new and
+  edited files.
